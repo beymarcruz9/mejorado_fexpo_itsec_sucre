@@ -1,0 +1,178 @@
+/* Estilos para la página de carátula */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Navegación */
+nav.navegacion {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.navegacion h1 {
+    margin: 0 0 20px 0;
+    font-size: 24px;
+}
+
+.navegacion ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navegacion li {
+    margin: 0 10px;
+}
+
+.navegacion a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #555;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.navegacion a:hover {
+    background-color: #777;
+}
+
+/* Página de Carátula */
+main.caratula {
+    background: linear-gradient(135deg, #FFD700, #1E90FF);
+    min-height: 80vh;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.logos {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.escudo, .logo-carrera {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    width: 300px;
+    text-align: center;
+}
+
+.escudo h2, .logo-carrera h2 {
+    color: #1E90FF;
+    margin-bottom: 15px;
+}
+
+.imagen-container {
+    margin: 15px 0;
+}
+
+.imagen-container img {
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    border: 2px solid #1E90FF;
+    max-width: 100%;
+    height: auto;
+}
+
+.informacion {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    margin: 20px auto;
+    max-width: 600px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+.informacion h1 {
+    color: #1E90FF;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.informacion h2 {
+    color: #FFD700;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.datos-estudiante {
+    text-align: left;
+    font-size: 18px;
+}
+
+.datos-estudiante p {
+    margin: 15px 0;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-left: 4px solid #1E90FF;
+    transition: background-color 0.3s;
+}
+
+.datos-estudiante p:hover {
+    background-color: #e9e9e9;
+}
+
+/* Pie de página */
+footer.pie-pagina {
+    background-color: #1E90FF;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+footer.pie-pagina p {
+    margin: 0;
+    font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navegacion ul {
+        flex-direction: column;
+    }
+    
+    .logos {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .escudo, .logo-carrera {
+        width: 90%;
+    }
+    
+    .informacion {
+        margin: 20px 10px;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navegacion h1 {
+        font-size: 20px;
+    }
+    
+    .informacion h1 {
+        font-size: 28px;
+    }
+    
+    .informacion h2 {
+        font-size: 20px;
+    }
+}

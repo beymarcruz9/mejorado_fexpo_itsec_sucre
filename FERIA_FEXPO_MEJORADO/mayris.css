@@ -1,0 +1,204 @@
+/* Estilos para la página de Mayris */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Navegación */
+nav.navegacion {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.navegacion h1 {
+    margin: 0 0 20px 0;
+    font-size: 24px;
+}
+
+.navegacion ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navegacion li {
+    margin: 0 10px;
+}
+
+.navegacion a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #555;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.navegacion a:hover {
+    background-color: #777;
+}
+
+/* Emprendimiento Mayris */
+.emprendimiento.mayris {
+    background: linear-gradient(135deg, #FFA500, #F5F5DC, #FFE4B5);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.emprendimiento.mayris h1 {
+    color: #8B4513;
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.emprendimiento.mayris h2 {
+    color: #FF8C00;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.descripcion {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 30px auto;
+    max-width: 900px;
+    font-size: 18px;
+    text-align: justify;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    border: 3px solid #FFA500;
+    line-height: 1.8;
+}
+
+.video {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.video h3 {
+    color: white;
+    background: linear-gradient(45deg, #8B4513, #D2691E);
+    padding: 20px;
+    border-radius: 15px;
+    font-size: 26px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.video iframe {
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    border: 4px solid #FFA500;
+    width: 600px;
+    height: 400px;
+}
+
+.fotos, .fotos-adicionales {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.fotos h3, .fotos-adicionales h3 {
+    color: white;
+    background: linear-gradient(45deg, #8B4513, #D2691E);
+    padding: 20px;
+    border-radius: 15px;
+    font-size: 26px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.fotos-grid, .fotos-grid-adicionales {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.foto {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 500px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    border: 3px solid #FFA500;
+    transition: transform 0.3s ease;
+    text-align: center;
+}
+
+.foto:hover {
+    transform: translateY(-5px);
+}
+
+.foto iframe {
+    border-radius: 10px;
+    border: 2px solid #FF8C00;
+    width: 400px;
+    height: 300px;
+}
+
+.foto p {
+    font-size: 16px;
+    color: #8B4513;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.informacion-adicional {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 40px auto;
+    max-width: 800px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    border: 3px solid #FFA500;
+}
+
+.informacion-adicional h3 {
+    color: #8B4513;
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #FFA500;
+}
+
+.detalles {
+    display: grid;
+    gap: 15px;
+}
+
+.detalles p {
+    background: linear-gradient(90deg, #FFF8DC, #F5F5DC);
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #FFA500;
+    font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navegacion ul { flex-direction: column; }
+    .emprendimiento.mayris h1 { font-size: 32px; }
+    .emprendimiento.mayris h2 { font-size: 22px; }
+    .video iframe { width: 100%; height: 250px; }
+    .foto iframe { width: 100%; height: 200px; }
+    .fotos-grid, .fotos-grid-adicionales { flex-direction: row; }
+}
+
+@media (max-width: 480px) {
+    .emprendimiento.mayris { padding: 20px 10px; }
+    .fotos-grid, .fotos-grid-adicionales { flex-direction: column; align-items: center; }
+}
